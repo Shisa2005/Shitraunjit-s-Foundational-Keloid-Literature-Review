@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Keloid Fibroblast Lifecycle | Shitraunjit Salam</title>
+
+  <!-- Google Scholar Metadata -->
+  <meta name="citation_title" content="The Keloid Fibroblast Lifecycle: A Foundational Mapping of Extracellular Matrix Dysregulation, Signaling Checkpoints, and Multimodal Therapeutics" />
+  <meta name="citation_author" content="Salam, Shitraunjit" />
+  <meta name="citation_publication_date" content="2026/12/31" />
+  <meta name="citation_doi" content="https://doi.org/10.5281/zenodo.25799338" />
+  <meta name="citation_pdf_url" content="https://doi.org" />
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --body: #334155;
+      --muted: #64748b;
+      --accent: #0f766e;
+      --accent-hover: #115e59;
+      --orcid: #a6ce39;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--body);
+      line-height: 1.7;
+      padding: 2.5rem 1rem;
+    }
+    .card {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2.75rem;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
+    }
+    .meta-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    h1 {
+      font-size: 1.85rem;
+      line-height: 1.28;
+      color: var(--text);
+      font-weight: 800;
+      margin-bottom: 1.1rem;
+    }
+    .author-line {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .orcid-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--muted);
+      text-decoration: none;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      transition: 0.15s;
+    }
+    .orcid-link:hover { border-color: var(--orcid); color: var(--text); }
+    .orcid-dot {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      background: var(--orcid);
+      color: #fff;
+      font-size: 0.68rem;
+      font-weight: 800;
+    }
+    .affiliation {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-top: 0.35rem;
+      margin-bottom: 1.75rem;
+    }
+    .action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      padding-bottom: 1.75rem;
+      margin-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.72rem 1.35rem;
+      border-radius: 8px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+    .btn-zenodo {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn-zenodo:hover { background: var(--accent-hover); }
+    .btn-orcid {
+      background: #ffffff;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-orcid:hover { background: #f8fafc; border-color: #cbd5e1; }
+    h2 {
+      font-size: 1.15rem;
+      color: var(--text);
+      margin-bottom: 0.75rem;
+      font-weight: 700;
+    }
+    p {
+      margin-bottom: 1rem;
+      text-align: justify;
+      font-size: 0.98rem;
+    }
+    .keywords {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin: 1.5rem 0 2rem;
+    }
+    .kw {
+      font-size: 0.8rem;
+      font-weight: 500;
+      background: #f1f5f9;
+      color: #475569;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+    }
+    .cite-section {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+      margin-top: 1.5rem;
+    }
+    .cite-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.6rem;
+    }
+    .cite-header span {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .copy-btn {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.3rem 0.75rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .copy-btn:hover { background: #f1f5f9; }
+    pre {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.8rem;
+      color: #334155;
+      overflow-x: auto;
+      line-height: 1.5;
+    }
+    footer {
+      margin-top: 2rem;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="meta-top">
+      <span>Narrative Review Preprint • CC BY 4.0</span>
+      <span>8,019 Words • 51 References</span>
+    </div>
+
+    <h1>The Keloid Fibroblast Lifecycle: A Foundational Mapping of Extracellular Matrix Dysregulation, Signaling Checkpoints, and Multimodal Therapeutics</h1>
+
+    <div class="author-line">
+      <span>Shitraunjit Salam</span>
+      <a class="orcid-link" href="https://orcid.org/0009-0005-9573-7623" target="_blank" rel="noopener">
+        <span class="orcid-dot">iD</span> https://orcid.org/0009-0005-9573-7623
+      </a>
+    </div>
+    <div class="affiliation">
+      Department of Radiodiagnosis, Regional Institute of Medical Sciences (RIMS), Imphal, Manipur, India – 795004
+    </div>
+
+    <!-- Direct Primary Links to Main Paper (Zenodo) & ORCID -->
+    <div class="action-bar">
+      <a class="btn btn-zenodo" href="https://doi.org" target="_blank" rel="noopener">
+        📄 Read Full Paper &amp; PDF on Zenodo
+      </a>
+      <a class="btn btn-orcid" href="https://orcid.org/0009-0005-9573-7623" target="_blank" rel="noopener">
+        <span class="orcid-dot">iD</span> View ORCID Record
+      </a>
+    </div>
+
+    <h2>Abstract</h2>
+    <p>
+      Keloids represent a profound clinical challenge in dermatology and plastic surgery, characterized by benign yet aggressive fibroproliferative dermal growth extending beyond the margins of the original cutaneous injury. Driven by an overproduction of extracellular matrix proteins, particularly Type I and Type III collagen, the molecular mechanisms underlying keloid pathogenesis remain a focus of active biomedical research. This narrative review provides a foundational structural mapping of the keloid fibroblast lifecycle, tracing cellular progression from embryonic origin and epithelial-to-mesenchymal transition (EMT) through to canonical TGF-beta/Smad signaling hyperactivation. Furthermore, we examine the epigenetic downfield silencing of the <em>SMAD7</em> molecular brake, alpha-SMA-mediated myofibroblast differentiation, and the self-sustaining mechanotransduction feedback loop driven by extracellular matrix stiffness.
+    </p>
+    <p>
+      To contextualize this pathology, this paper outlines the step-by-step biology of normal collagen production, tracing how cells build preprocollagen using the Central Dogma, modify it inside the cell using Vitamin C, and export it to the skin where the enzyme lysyl oxidase (LOX) cross-links the fibers. By comparing normal healing to pathological scarring, this review highlights the structural differences that separate keloids from typical hypertrophic scars. It maps out the specific genetic targets such as <em>COL1A1</em>, <em>VEGFA</em>, <em>Bcl-2</em>, and <em>p53</em>, which allow keloid fibroblasts to grow out of control and evade normal cell death. Finally, this review examines current clinical treatment modalities, connecting them with targeted cellular checkpoints including intralesional corticosteroids, 5-Fluorouracil (5-FU), cryotherapy, and fractional CO<sub>2</sub> laser therapies.
+    </p>
+
+    <div class="keywords">
+      <span class="kw">Keloids</span>
+      <span class="kw">Fibroblast Lifecycle</span>
+      <span class="kw">Extracellular Matrix</span>
+      <span class="kw">Collagen Biosynthesis</span>
+      <span class="kw">TGF-beta/Smad Signaling</span>
+      <span class="kw">Mechanotransduction</span>
+      <span class="kw">Apoptosis Evasion</span>
+      <span class="kw">Multimodal Therapy</span>
+    </div>
+
+    <div class="cite-section">
+      <div class="cite-header">
+        <span>BibTeX Citation</span>
+        <button class="copy-btn" onclick="navigator.clipboard.writeText(document.getElementById('bib').innerText); this.innerText='Copied!';">Copy</button>
+      </div>
+      <pre id="bib">@article{salam2026keloid,
+  title     = {The Keloid Fibroblast Lifecycle: A Foundational Mapping of Extracellular Matrix Dysregulation, Signaling Checkpoints, and Multimodal Therapeutics},
+  author    = {Salam, Shitraunjit},
+  year      = {2026},
+  month     = {dec},
+  publisher = {Zenodo},
+  doi       = {https://doi.org/10.5281/zenodo.25799338},
+  url       = {https://doi.org}
+}</pre>
+    </div>
+
+    <footer>
+      DOI: <a href="https://doi.org" target="_blank" rel="noopener">https://doi.org</a> &bull;
+      ORCID: <a href="https://orcid.org/0009-0005-9573-7623" target="_blank" rel="noopener">0009-0005-9573-7623</a>
+    </footer>
+  </main>
+</body>
+</html>
